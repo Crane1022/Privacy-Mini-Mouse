@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PrivacySurvey
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -42,3 +43,6 @@ npm run build
 ```sh
 npm run lint
 ```
+=======
+# PrivacySurvey
+>>>>>>> 6a97b534c786fa86f72b091b50e901cfcc2da454
